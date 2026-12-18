@@ -1586,3 +1586,44 @@ def pemasangan_wifi():
         print("Input harus berupa angka!")
 
         
+
+# ==============================
+# LIHAT DATA KOMPLAIN
+# ==============================
+
+# Dikerjakan oleh: Nizam
+def lihat_komplain():
+    print("\n=== DATA KOMPLAIN ===")
+
+    if not data_komplain:
+        print("Belum ada komplain.")
+        return
+
+    for data in data_komplain:
+        garis()
+        print("Tiket    :", data["tiket"])
+        print("Nama     :", data["nama"])
+        print("Gangguan :", data["gangguan"])
+        print("Status   :", data["status"])
+
+# ==============================
+# LIHAT DATA PEMASANGAN
+# ==============================
+
+# Dikerjakan oleh: Nizam
+def lihat_pemasangan():
+    print("\n=== DATA PEMASANGAN WIFI ===")
+
+    if not data_pemasangan:
+        print("Belum ada permintaan pemasangan.")
+        return
+
+    for data in data_pemasangan:
+        garis()
+        print("Tiket  :", data["tiket"])
+        print("Nama   :", data["nama"])
+        print("Alamat :", data["alamat"])
+        print("Paket  :", data["paket"])
+        print("Status :", data["status"])
+
+        
