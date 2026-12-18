@@ -1626,4 +1626,60 @@ def lihat_pemasangan():
         print("Paket  :", data["paket"])
         print("Status :", data["status"])
 
-        
+        # ==============================
+# CEK STATUS LAYANAN    
+# ==============================
+
+# Dikerjakan oleh: Ailen
+def cek_status():
+    print("\n=== CEK STATUS LAYANAN ===")
+
+    tiket = input("Masukkan nomor tiket: ")
+
+    semua_data = data_komplain + data_pemasangan
+
+    for data in semua_data:
+        if data["tiket"] == tiket:
+            print("\nNomor Tiket :", data["tiket"])
+            print("Nama        :", data["nama"])
+            print("Status      :", data["status"])
+            return
+
+    print("Nomor tiket tidak ditemukan!")
+
+# ==============================
+# PROGRAM UTAMA
+# ==============================
+
+# Dikerjakan oleh: Ailen
+def main():
+    while True:
+        menu()
+
+        try:
+            pilihan = int(input("Pilih menu (1-6): "))
+
+            if pilihan == 1:
+                buat_komplain()
+
+            elif pilihan == 2:
+                pemasangan_wifi()
+
+            elif pilihan == 3:
+                lihat_komplain()
+
+            elif pilihan == 4:
+                lihat_pemasangan()
+
+            elif pilihan == 5:
+                cek_status()
+
+            elif pilihan == 6:
+                print("Terima kasih telah menggunakan layanan WiFi.")
+                break
+
+            else:
+                print("Menu tidak tersedia!")
+
+        except ValueError:
+            print("Masukkan angka yang benar!")
